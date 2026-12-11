@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Adaptive LiDAR Mapping System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>ADAPTIVE LiDAR MAPPING</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+
+    <h1>Adaptive Variable-Resolution<br>
+        2.5D LiDAR Mapping</h1>
+
+    <p>
+        Intelligent environment mapping using
+        adaptive grid resolution and obstacle detection.
+    </p>
+
+    <a href="#dashboard" class="btn">Explore Dashboard</a>
+
+</section>
+
+<section class="dashboard" id="dashboard">
+
+    <h1>LiDAR Mapping Dashboard</h1>
+
+    <div class="status">
+        <div class="card">
+            <h3>System Status</h3>
+            <p id="systemStatus">Offline</p>
+        </div>
+
+        <div class="card">
+            <h3>Detected Obstacles</h3>
+            <p id="obstacles">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Point Density</h3>
+            <p id="density">0%</p>
+        </div>
+
+        <div class="card">
+            <h3>Map Resolution</h3>
+            <p id="resolution">Normal</p>
+        </div>
+    </div>
+
+    <div class="map-section">
+
+        <h2>2.5D Environment Map</h2>
+
+        <div id="map" class="map"></div>
+
+        <div class="buttons">
+
+            <button onclick="startMapping()">
+                Start Mapping
+            </button>
+
+            <button onclick="stopMapping()">
+                Stop Mapping
+            </button>
+
+            <button onclick="resetMapping()">
+                Reset Map
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="about" id="about">
+
+    <h1>About Our Project</h1>
+
+    <p>
+        This project develops an Adaptive Variable-Resolution
+        2.5D LiDAR Mapping System.
+
+        It uses LiDAR scan information to create an
+        environment map with height information.
+
+        Complex regions are divided into finer grid cells,
+        while flat and empty regions use coarser cells.
+
+        This improves mapping efficiency and
+        environmental representation.
+    </p>
+
+</section>
+
+<footer>
+    <p>SIH2026 | SIH26053 | Adaptive LiDAR Mapping System</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
